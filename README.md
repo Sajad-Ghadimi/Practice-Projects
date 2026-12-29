@@ -1,20 +1,10 @@
-<!-- PROJECT INDEX IS UPDATED AUTOMATICALLY BY .github/workflows/update-project-index.yml -->
-
-<div align="center">
-
 # Practice Projects
 
-Small Python programs and exercises from my learning journey.
+A collection of small Python exercises and practice programs I write while learning programming.
 
-<img src="https://skillicons.dev/icons?i=python,vscode,git,github&theme=dark" alt="Python, VS Code, Git and GitHub" />
+## Contents
 
-</div>
-
----
-
-## About
-
-This repository is where I practice Python, experiment with new concepts, and keep the code I write while learning.
+The Python exercises are stored in the [`Python-Fundamentals`](./Python-Fundamentals) folder. They cover the basics of Python and will grow as I learn more.
 
 ## Project Index
 
@@ -22,9 +12,3 @@ This repository is where I practice Python, experiment with new concepts, and ke
 | File | Topic |
 |:--|:--|
 <!-- PROJECT-INDEX:END -->
-
----
-
-<div align="center">
-  <sub>Learning by writing code, one project at a time.</sub>
-</div>
