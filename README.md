@@ -9,6 +9,6 @@ The Python exercises are stored in the [`Python-Fundamentals`](./Python-Fundamen
 ## Project Index
 
 <!-- PROJECT-INDEX:START -->
-| File | Topic |
+| FILE | TOPIC |
 |:--|:--|
 <!-- PROJECT-INDEX:END -->
